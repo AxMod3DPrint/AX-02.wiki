@@ -12,6 +12,8 @@
 * 1x IEC socket
 * 1x [RJ45 Coupler](http://uk.rs-online.com/web/p/products/3409624/)
 * 2x 4020 Turbine Blower Fan
+* 1m 14AWG Wire
+* 1x IEC to mains plug cable (Kettle Lead)
 
 ### Hardware
 * 5m GT2 6mm wide Belt
@@ -22,9 +24,10 @@
 * 3x 6mmxM3 Socket Cap Bolts
 * 12x 8mmxM3 Socket Cap Bolts
 * 12x 16mmxM3 Socket Cap Bolts
-* 4x 40mmxM3 Machine Screw
+* 4x 40mmxM3 Countersunk Machine Screw
 * 6x 12mmxM3 Flanged Button Head Hex Bolt (Carriage Ball Ends)
 * 6x 16mmxM3 Flanged Button Head Hex Bolt (Effector Ball Ends)
+* 6x 8mmxM3 Countersunk Machine Screws
 * 10x M3 Nyloc Nuts
 * 30x M3 Washer
 * 22x 8mmxM4 Flanged Button Head Hex Bolt
@@ -37,6 +40,11 @@
 * 1x MK8 Drive gear
 * 2m Pultruded Carbon Fibre Tube
 * 12x Traxxas TRX5347 Ball joints
+* 6x 630mm 8mm Linear Shaft
+* 1x 320mm Diameter 5mm Thick Build plate (See DXF File)
+* 1x 305mm Diameter Buildtak/Printbite sheet
 
-
-
+### Extrusions
+* 3x 700mm 2060 Aluminium Extrusion
+* 6x 370mm 2040 Aluminium Extrusion
+* 3x 370mm 2020 Aluminium Extrusion
