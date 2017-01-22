@@ -10,7 +10,8 @@
 * 2x SSR25-DA Solid State Relay (Bed and Power Control)
 * 1x MicroSD extension 
 * 1x IEC socket
-* 1x 
+* 1x [RJ45 Coupler](http://uk.rs-online.com/web/p/products/3409624/)
+* 2x 4020 Turbine Blower Fan
 
 ### Hardware
 * 5m GT2 6mm wide Belt
@@ -18,12 +19,24 @@
 * 3x GT2 Idler Pulley 5mm ID
 * 100x 4mm Pre-Assembly T-Nut
 * 20x 4mm Drop in Hammer Head T-Nut
+* 3x 6mmxM3 Socket Cap Bolts
 * 12x 8mmxM3 Socket Cap Bolts
-* 22x 8mmxM4 Bolts
-* 3x 6mmxM3 Bolts
-* 12x 16mmxM3 Bolts
-* 27x 14mmxM4Bolt
-
+* 12x 16mmxM3 Socket Cap Bolts
+* 4x 40mmxM3 Machine Screw
+* 6x 12mmxM3 Flanged Button Head Hex Bolt (Carriage Ball Ends)
+* 6x 16mmxM3 Flanged Button Head Hex Bolt (Effector Ball Ends)
+* 10x M3 Nyloc Nuts
+* 30x M3 Washer
+* 22x 8mmxM4 Flanged Button Head Hex Bolt
+* 30x 14mmxM4 Bolt Countersunk Hex Head Bolt
+* 50x 8mmxM4 Flanged Button Head Hex Bolt
+* 3x 20mmxM5 Flanged Button Head Hex Bolt
+* 30x No8 Cup washers
+* 3x M3 20mm Nylon Spacer
 * 1x 608ZZ Bearing
 * 1x MK8 Drive gear
+* 2m Pultruded Carbon Fibre Tube
+* 12x Traxxas TRX5347 Ball joints
+
+
 
