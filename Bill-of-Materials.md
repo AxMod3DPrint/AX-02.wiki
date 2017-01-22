@@ -6,6 +6,7 @@
 * 4x DRV8825
 * 4x 0.9° Nema 17 Stepper Motor
 * 3x Optical Endstop
+* 1x SN04-NPN NO Proximity Sensor (4.8-30v)
 * 1x 24v 15A PSU
 * 2x SSR25-DA Solid State Relay (Bed and Power Control)
 * 1x MicroSD extension 
