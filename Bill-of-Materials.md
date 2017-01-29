@@ -26,8 +26,8 @@
 * 12x 8mmxM3 Socket Cap Bolts
 * 12x 16mmxM3 Socket Cap Bolts
 * 4x 40mmxM3 Countersunk Machine Screw
-* 6x 12mmxM3 Flanged Button Head Hex Bolt (Carriage Ball Ends)
-* 6x 16mmxM3 Flanged Button Head Hex Bolt (Effector Ball Ends)
+* 12x 12mmxM3 Flanged Button Head Hex Bolt (Carriage Ball Ends)
+* 12x 16mmxM3 Flanged Button Head Hex Bolt (Effector Ball Ends)
 * 6x 8mmxM3 Countersunk Machine Screws
 * 10x M3 Nyloc Nuts
 * 30x M3 Washer
@@ -35,6 +35,7 @@
 * 30x 14mmxM4 Bolt Countersunk Hex Head Bolt
 * 50x 8mmxM4 Flanged Button Head Hex Bolt
 * 3x 20mmxM5 Flanged Button Head Hex Bolt
+* 12x M4x20mm Cup Point Grub Screws
 * 30x No8 Cup washers
 * 3x M3 20mm Nylon Spacer
 * 1x 608ZZ Bearing
