@@ -9,7 +9,7 @@
 * 1x SN04-NPN NO Proximity Sensor (4.8-30v)
 * 1x 24v 15A PSU
 * 2x SSR25-DA Solid State Relay (Bed and Power Control)
-* 1x MicroSD extension 
+* 1x Panel mount MicroSD extension 
 * 1x IEC socket
 * 1x [RJ45 Coupler](http://uk.rs-online.com/web/p/products/3409624/)
 * 2x 4020 Turbine Blower Fan
@@ -40,7 +40,7 @@
 * 3x M3 20mm Nylon Spacer
 * 1x 608ZZ Bearing
 * 1x MK8 Drive gear
-* 2m Pultruded Carbon Fibre Tube
+* 3m Pulstruded 6mm outer, 4mm inner Carbon Fibre Tube, cut to 6x 370mm
 * 12x Traxxas TRX5347 Ball joints
 * 6x 630mm 8mm Linear Shaft
 * 1x 320mm Diameter 5mm Thick Build plate (See DXF File)
