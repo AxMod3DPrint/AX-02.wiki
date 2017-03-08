@@ -49,4 +49,4 @@
 ### Extrusions
 * 3x 700mm 2060 Aluminium Extrusion
 * 6x 370mm 2040 Aluminium Extrusion
-* 3x 370mm 2020 Aluminium Extrusion
+* 3x 370mm 2020 Aluminium Extrusion - this will be changed to 2040 soon
